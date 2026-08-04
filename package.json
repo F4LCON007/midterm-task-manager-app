@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://F4LCON007.github.io/midterm-task-manager-app",
+  "homepage": "https://F4LCON007.github.io/midterm-pos-app",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
